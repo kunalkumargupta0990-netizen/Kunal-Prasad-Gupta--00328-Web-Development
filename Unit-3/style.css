@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; padding: 40px 18px;
+  font-family: Arial, sans-serif; background: linear-gradient(135deg, #e7f0ff, #f8fbff);
+  color: #1e2d3d;
+}
+.page { width: min(100%, 760px); margin: auto; }
+h1 { text-align: center; color: #153f70; margin-bottom: 28px; }
+.student-card {
+  display: flex; align-items: center; gap: 24px; padding: 28px;
+  background: white; border: 1px solid #d6e1ed; border-radius: 18px;
+  box-shadow: 0 8px 24px #193a5c18; margin: auto;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.student-card:hover { transform: translateY(-6px); box-shadow: 0 16px 34px #193a5c2b; }
+.avatar {
+  flex: 0 0 112px; height: 112px; display: grid; place-items: center;
+  border-radius: 50%; color: white; background: #1767ad; font-size: 27px; font-weight: bold;
+}
+.details h2 { margin: 0 0 8px; color: #174d80; }
+.course { color: #536b80; font-weight: bold; }
+.info p { margin: 9px 0; line-height: 1.45; }
+.hint { text-align: center; color: #637386; font-size: 14px; margin-top: 20px; }
+@media (max-width: 560px) {
+  .student-card { flex-direction: column; text-align: center; padding: 22px; }
+  .info p { text-align: left; }
+}
